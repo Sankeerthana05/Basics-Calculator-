@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: linear-gradient(to right,#f8c1fc,#b388eb);
+    font-family: "Ysabeau SC",sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+h1{
+    font-family: "Nerko One",cursive;
+    font-weight: 400;
+    font-size: 4rem;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #4a47a3;
+    text-shadow: 2px 2px 7px rgba(0,0,0,0.2);
+}
+
+.full{
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+    padding: 30px;
+    text-align: center;
+    max-width: 400px;
+    width: 100%;
+}
+
+.calcTable{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.calcTable label{
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #4a47a3;
+}
+
+.calcTable input{
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #d4d4d4;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.calcTable input:focus{
+    border-color: #8093f1;
+    box-shadow: 0 0 5px #8093f1;
+}
+
+.operations{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.operations button{
+    background:#8093f1;
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.operations button:hover{
+    background: #4a47a3;
+}
+
+#result{
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #4a47a3;
+    margin-top: 10px;
+    padding: 10px;
+    background: #f4f4f4;
+    border-radius: 8px;
+    border: 1px solid #d4d4d4;
+}
+

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="calc.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nerko+One&family=Ysabeau+SC:wght@1..1000&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>Calculator</h1>
+
+    <div class="full">
+        <div class="calcTable">
+            <label for="num1">Enter the 1st number</label>
+            <input type="number" id="num1">
+            <br>
+            <label for="num2">Enter the 2nd number</label>
+            <input type="number" id="num2">
+         </div>
+
+         <div class="operations">
+            <button id="sum" >+</button>
+            <button id="diff" onclick="diff2()">-</button>
+            <button id="product" onclick="product2()">*</button>
+            <button id="divi" onclick="divi2()">/</button>
+            <button id="mod" onclick="mo2()">%</button>
+        </div>
+
+        
+    
+        <p id="result">
+            <strong>Output will be appeared here</strong>
+        </p>
+    </div>
+
+    
+
+    <script src="calc.js"></script>
+</body>
+</html>
